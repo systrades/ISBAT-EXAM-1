@@ -1,0 +1,142 @@
+﻿<Page
+    x:Class="ISBAT_EXAM.License_page"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ISBAT_EXAM"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/krolestwo_nauki-road-signs-6003533_1920.jpg"/>
+
+        </Grid.Background>
+        <TextBlock Text="IOV Training Quiz Categories"
+            HorizontalAlignment="Left"
+            Margin="15,30,0,0"
+            VerticalAlignment="Top"
+            FontSize="20"
+            FontWeight="Bold"
+            Foreground="White"/>
+
+        <Button Content="⬅️ Back"
+                HorizontalAlignment="Right"
+                Click="Back_Click"
+                CornerRadius="10"
+                Background="Red"
+                Foreground="White"
+                Margin="0,10,0,0"
+                VerticalAlignment="Top"
+                Width="150"/>
+
+        <StackPanel Padding="10" Margin="27,97,635,466"
+               Background="Blue"
+               CornerRadius="10">
+            <Button Content="?"
+                    
+                    FontSize="40"
+                    
+                    
+                    Width="167"
+                    
+                    HorizontalAlignment="Center"
+                    Foreground="White"
+                    Background="Transparent" Height="57" RenderTransformOrigin="0.5,0.5" 
+                    Click="Quiz_Click">
+
+            </Button>
+
+
+            <TextBlock Text="Vehicle Rules Quiz"
+                  Foreground="White"
+                  HorizontalAlignment="Center"
+                  FontSize="18"
+                  FontWeight="Bold"
+                 
+                  Margin="0,10,0,0" Width="246" Height="28"/>
+            <TextBlock Text="Start IOV trial questions"
+                  Foreground="White"
+                  HorizontalAlignment="Center"
+                  FontSize="11"
+                    Margin="0,10,0,0" Width="207" Height="28"/>
+
+
+        </StackPanel>
+
+        <StackPanel Padding="10" Margin="661,104,2,474"
+        Background="White"
+        CornerRadius="10">
+            <Button Content="🕹️"
+             HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Road Signs"
+           Foreground="Gray"
+           HorizontalAlignment="Center"
+           FontSize="18"
+           FontWeight="Bold"
+          
+           Margin="0,10,0,0" Width="254" Height="28"/>
+            <TextBlock Text="Traffic signs Knowledge"
+           Foreground="Gray"
+           HorizontalAlignment="Center"
+           VerticalAlignment="Top"
+           FontSize="11"
+             Margin="0,10,0,0" Width="250" Height="50"/>
+
+
+
+        </StackPanel>
+
+        <StackPanel Padding="10" Margin="27,407,640,142"
+       Background="White"
+       CornerRadius="10">
+            <Button Content="⚠️"
+            HorizontalAlignment="Center"
+                    Background="Transparent"/>
+
+
+            <TextBlock Text="Driving safety"
+           Foreground="Gray"
+           HorizontalAlignment="Center"
+           FontSize="18"
+           FontWeight="Bold"
+          
+           Margin="0,10,0,0" Width="222" Height="32"/>
+            <TextBlock Text="Safety awareness questions"
+           Foreground="Gray"
+           HorizontalAlignment="Center"
+           VerticalAlignment="Top"
+           FontSize="11"
+             Margin="0,10,0,0" Width="250" Height="50"/>
+
+
+        </StackPanel>
+
+        <StackPanel Padding="10" Margin="653,407,32,139"
+Background="White"
+CornerRadius="10">
+            <Button Content="🔁"
+     HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Inspection rules"
+   Foreground="Gray"
+   HorizontalAlignment="Left"
+   FontSize="18"
+   FontWeight="Bold"
+  
+   Margin="0,10,0,0" Width="364" Height="30"/>
+            <TextBlock Text="Vehicle inspection Knowledge"
+   Foreground="Gray"
+   HorizontalAlignment="Left"
+   VerticalAlignment="Top"
+   FontSize="11"
+     Margin="0,10,0,0" Width="250" Height="50"/>
+
+
+
+        </StackPanel>
+
+    </Grid>
+</Page>
